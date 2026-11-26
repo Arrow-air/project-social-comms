@@ -64,3 +64,21 @@ Both lines cleared the floor in all four weeks. Weeks are cut on US Mountain tim
 
 Weeks 2 and 3 were cross-checked against an X search of the account, which turned up one reply and one video post missing from the hand-collected list for week 2. The reply at 27 Sep 23:20 UTC belongs to Period 3 Week 4 and is not counted again in week 1.
 
+
+## Period 5: 26 October to 22 November 2026
+
+| Week | Posts/clips (≥ 7) | Posts met? | Replies (≥ 15/wk) | Replies met? | Evidence |
+| ---- | ----------------: | :--------: | ----------------: | :----------: | -------- |
+| Wk 1 (26 Oct–1 Nov) | 8 | ✅ | 17 | ✅ | [wk1 links](period-5-wk1-evidence.md) |
+| Wk 2 (2–8 Nov) | 8 | ✅ | 16 | ✅ | [wk2 links](period-5-wk2-evidence.md) |
+| Wk 3 (9–15 Nov) | 7 | ✅ | 17 | ✅ | [wk3 links](period-5-wk3-evidence.md) |
+| Wk 4 (16–22 Nov) | 7 | ✅ | 12 | ⚠️ 12/15 pro-rated | [wk4 links](period-5-wk4-evidence.md) |
+
+**Released:** posts $3,136 / $3,136 · replies $1,276.80 / $1,344 · **period total $4,412.80 / $4,480**
+
+Posts cleared the floor in all four weeks, so the posts share releases in full. Replies cleared in weeks 1 to 3; week 4 landed 12 against the floor of 15 and pro-rates to 12/15 of that week's $336, or $268.80, docking $67.20 from the period.
+
+Weeks are cut on US Mountain time (UTC−6 until 1 November, UTC−7 after). Posts include YouTube videos and Shorts alongside X, and comments from the @arrow-air YouTube account count as replies. YouTube only shows a comment's relative age to viewers, so the nine YouTube comments are dated approximately and placed by their upload and the account's X activity at the time; the three shown as "9 days ago" are counted in week 3.
+
+X activity was pulled with two independent searches over offset date windows, which returned the same items. Media replies and continuations were checked on their status pages.
+
